@@ -2,7 +2,7 @@ Docker installation as per https://docs.docker.com/engine/install/ubuntu/#instal
 
 # Nginx Docker config
 Created `/containers/frontend-serve` directory
-Vue app files to serve in ./static dir.
+Vue app files to serve in /var/www/ dir.
 
 
 docker-compose.yml
