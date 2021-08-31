@@ -16,7 +16,6 @@ web:
    - "8080:8080"
 ```
 
-Start with `sudo docker-compose up -d`.
 ./templates/default.conf.template
 ```
 server {
@@ -31,3 +30,7 @@ server {
 }
 ```
 
+Start the container with 
+```bash
+sudo docker-compose up -d
+```
