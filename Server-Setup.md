@@ -13,13 +13,13 @@ web:
    - ./templates:/etc/nginx/templates
    - /var/www:/app
   ports:
-   - "80:80"
+   - "80:8080"
 ```
 
 ./templates/default.conf.template
 ```
 server {
-    listen       80;
+    listen       8080;
     server_name  localhost;
 
     charset utf-8;
