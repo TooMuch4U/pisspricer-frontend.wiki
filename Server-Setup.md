@@ -2,7 +2,7 @@ Docker installation as per https://docs.docker.com/engine/install/ubuntu/#instal
 
 # Nginx Docker config
 Created `/containers/nginx` directory
-Vue app files to serve in /var/www/ dir.
+Vue app files to serve in /var/www/main dir.
 
 
 docker-compose.yml
@@ -25,7 +25,7 @@ server {
     charset utf-8;
 
     location / {
-        root /app/;
+        root /app/main;
     }
 }
 ```
