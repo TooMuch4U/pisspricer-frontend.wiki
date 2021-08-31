@@ -1,7 +1,7 @@
 Docker installation as per https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 
-Create docker container for Vue.js frontend as per https://vuejs.org/v2/cookbook/dockerize-vuejs-app.html
-created `/containers/frontend-serve` directory
+
+Created `/containers/frontend-serve` directory
 Vue app files to serve in ./static dir.
 
 
