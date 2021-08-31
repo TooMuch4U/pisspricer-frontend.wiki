@@ -1,4 +1,4 @@
-Installing Docker
+Docker installation as per https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 ```bash
 sudo apt-get update
 sudo apt-get install \
