@@ -1,15 +1,32 @@
 Docker installation as per https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
-```bash
-sudo apt-get update
-sudo apt-get install \
-    apt-transport-https \
-    ca-certificates \
-    curl \
-    gnupg \
-    lsb-release
-echo \
-  "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu \
-  $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-sudo apt-get update
-sudo apt-get install docker-ce docker-ce-cli containerd.io
-````
+
+Create docker container for Vue.js frontend as per https://vuejs.org/v2/cookbook/dockerize-vuejs-app.html
+created `/containers/frontend-serve` directory
+Vue app files to serve in ./static dir.
+
+
+docker-compose.yml
+```
+web:
+  image: nginx
+  volumes:
+   - ./templates:/etc/nginx/templates
+   - ./static:/app
+  ports:
+   - "8080:8080"
+```
+
+./templates/default.conf.template
+```
+server {
+    listen       8080;
+    server_name  localhost;
+
+    charset utf-8;
+
+    location / {
+        root /app/;
+    }
+}
+```
+
