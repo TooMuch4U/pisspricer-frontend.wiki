@@ -1,6 +1,6 @@
 Docker installation as per https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 
-# Frontend
+# Nginx Docker config
 Created `/containers/frontend-serve` directory
 Vue app files to serve in ./static dir.
 
@@ -11,7 +11,7 @@ web:
   image: nginx
   volumes:
    - ./templates:/etc/nginx/templates
-   - ./static:/app
+   - /var/www:/app
   ports:
    - "8080:8080"
 ```
