@@ -16,16 +16,17 @@ web:
    - "80:8080"
 ```
 
-./templates/default.conf.template
+./templates/frontend.conf.template
 ```
 server {
-    listen       8080;
+    listen      8080;
     server_name  localhost;
 
     charset utf-8;
 
     location / {
         root /app/main;
+        try_files $uri $uri/ /index.html;
     }
 }
 ```
